@@ -25,3 +25,11 @@ a.card{display:block;text-decoration:none;}
 .seo-modelos h2{font-family:var(--font-display);font-size:20px;margin:0 0 6px;}
 .seo-modelos p{color:var(--texto-tenue);font-size:14px;margin:0 0 16px;}
 @media (max-width:760px){.ficha{grid-template-columns:1fr;}}
+
+/* Bloque de detalles en páginas de diseño */
+.detalles{max-width:760px;margin:0 0 44px;}
+.detalles h2{font-family:var(--font-display);font-size:22px;margin:0 0 12px;}
+.detalles h3{font-size:16px;margin:22px 0 8px;}
+.detalles p,.detalles li{color:var(--texto-tenue);line-height:1.7;font-size:15px;}
+.detalles ol{padding-left:20px;margin:0;}
+.detalles a{color:var(--neon);text-decoration:none;font-weight:600;}
