@@ -24,6 +24,12 @@ const Descarga = (() => {
     `;
 
     document.getElementById('btnDescargar').addEventListener('click', () => descargarArchivo(producto));
+
+    // Anuncio en la pantalla de descarga (separado del botón para evitar clics accidentales)
+    if (window.Ads) {
+      const slot = window.Ads.crearSlot('ficha');
+      if (slot) document.querySelector('#modalBody .wait-screen').appendChild(slot);
+    }
   }
 
   function descargarArchivo(producto) {
