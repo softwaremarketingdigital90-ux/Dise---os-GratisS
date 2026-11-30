@@ -1,0 +1,38 @@
+/* Anuncios (Adsterra). Configuración en js/ads-config.js */
+.ad-slot{
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+  margin:28px auto;max-width:100%;
+}
+.ad-slot::before{
+  content:"Publicidad";
+  font:600 10px/1 var(--font-texto, sans-serif);letter-spacing:.08em;text-transform:uppercase;
+  color:var(--texto-tenue, #9a9ea8);opacity:.65;margin-bottom:6px;
+}
+.ad-slot iframe{display:block;border:0;max-width:100%;background:transparent;}
+.ad-ph{
+  display:flex;align-items:center;justify-content:center;max-width:100%;
+  border:1px dashed var(--neon-dim, #a8cc2f);color:var(--neon, #d4ff3f);
+  font:600 12px var(--font-texto, sans-serif);background:rgba(212,255,63,.05);
+}
+.grid > .ad-slot{grid-column:1 / -1;margin:6px auto;}
+.wait-screen .ad-slot{margin-top:30px;}
+
+/* Columnas laterales */
+.ad-rail{display:none;position:fixed;top:96px;width:160px;z-index:5;}
+.ad-rail .ad-slot{margin:0;}
+@media (min-width:1480px) and (min-height:700px){
+  .ad-rail{display:block;}
+  .ad-rail.izq{left:calc(50% - 726px);}
+  .ad-rail.der{left:calc(50% + 566px);}
+}
+/* Pantallas medianas: columnas pegadas al borde y contenido un poco más angosto */
+@media (min-width:1300px) and (max-width:1479.98px) and (min-height:700px){
+  .ad-rail{display:block;}
+  .ad-rail.izq{left:12px;}
+  .ad-rail.der{right:12px;}
+  body.ads-rails .wrap,
+  body.ads-rails .nav-inner,
+  body.ads-rails .hero-inner,
+  body.ads-rails .modelos-nav,
+  body.ads-rails .promo-juego{max-width:calc(100vw - 400px) !important;}
+}
