@@ -131,3 +131,10 @@
   50%{transform:translateY(3px);}
 }
 .note{font-size:12px;color:var(--texto-tenue);margin-top:4px;text-align:center;}
+
+/* ---------- BOTÓN "VER MÁS" ---------- */
+.mas-wrap{display:flex;justify-content:center;margin-top:28px;}
+.mas-wrap .cat-btn{padding:12px 26px;}
+
+/* Las tarjetas son enlaces <a>: sin subrayado */
+a.card{display:block;text-decoration:none;}
